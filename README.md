@@ -4,40 +4,34 @@
 
 ![](https://github.com/halfrost/halfrost/blob/master/icons/header_1.png)
 
-<p align="center"> <img src="https://komarev.com/ghpvc/?username=Nimnapathum&label=Profile%20views&color=0e75b6&style=flat" alt="Nimnapathum" /> </p>
 
-<div align='center'> 🎓   Computer Science Undergraduate at University of Colombo School of Computing.</div>
-<hr>
-
-- Languages & Tools
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,scala,javascript,react,nodejs,c,cpp,rust,html,css,java,mysql,mongodb,express,php" />
-  </a>
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=vscode,git,docker,linux,postman,arduino,discord,stackoverflow" />
-  </a>
-</p>
-
-<hr>
-
-<p align='center'>
-<img width="45%" src="https://github-readme-stats-ten-gilt.vercel.app/api?username=Nimnapathum&show_icons=true&theme=gotham"/>
-</p>
+<div align='center'> 🎓 Computer Science Undergraduate at University of Colombo School of Computing.</div>
 <hr>
 <h3 align='center'> 🤝🏻 &nbsp;Connect with Me </h3>
 
+<div align="center">
+
+<a href="https://nimnapathum.tech">
+  <img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=500&size=18&duration=2600&pause=900&color=79C043&center=true&vCenter=true&width=520&lines=Software+engineer;Builder+of+useful+things;Curious+by+habit" alt="Software engineer. Builder of useful things. Curious by habit." />
+</a>
+
+<p>
+  <a href="https://nimnapathum.tech"><img src="https://img.shields.io/badge/Portfolio-nimnapathum.tech-79C043?style=for-the-badge&labelColor=131417" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/nimna-pathum-87a271266"><img src="https://img.shields.io/badge/LinkedIn-Nimna_Pathum-79C043?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iIzc5QzA0MyIgZD0iTTIwLjQ1IDIwLjQ1aC0zLjU2di01LjU3YzAtMS4zMy0uMDItMy4wNC0xLjg1LTMuMDQtMS44NSAwLTIuMTQgMS40NS0yLjE0IDIuOTR2NS42N0g5LjM0VjloMy40MnYxLjU2aC4wNWMuNDgtLjkgMS42NC0xLjg1IDMuMzctMS44NSAzLjYgMCA0LjI3IDIuMzcgNC4yNyA1LjQ2djYuMjh6TTUuMzQgNy40M2EyLjA2IDIuMDYgMCAxIDEgMC00LjEzIDIuMDYgMi4wNiAwIDAgMSAwIDQuMTN6TTcuMTIgMjAuNDVIMy41NlY5aDMuNTZ2MTEuNDV6TTIyLjIyIDBIMS43N0MuNzkgMCAwIC43NyAwIDEuNzN2MjAuNTRDMCAyMy4yMy43OSAyNCAxLjc3IDI0aDIwLjQ1Yy45OCAwIDEuNzgtLjc3IDEuNzgtMS43M1YxLjczQzI0IC43NyAyMy4yIDAgMjIuMjIgMHoiLz48L3N2Zz4%3D&labelColor=131417" alt="LinkedIn" /></a>
+  <a href="https://discord.gg/nimna7657"><img src="https://img.shields.io/badge/Discord-nimna7657-79C043?style=for-the-badge&logo=discord&logoColor=79C043&labelColor=131417" alt="Discord" /></a>
+</p>
+
+</div>
+
+---
+
 <p align="center">
-  <a href="https://www.linkedin.com/in/nimna-pathum-87a271266?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="nimna pathum" height="30" width="40" />
-  </a>  
+I build software end to end, and I like learning how things work,<br/>
+from code and machines to the stars.
+</p>
 
-  <a href="https://discord.gg/nimna7657" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="nimna7657" height="30" width="40" />
-  </a>
+<div align="center">
+<sub>More about me at <a href="https://nimnapathum.tech">nimnapathum.tech</a></sub>
+</div>
 
-<!--
-  <a href="https://github.com/nimnapathum">
-        <img alt="Nimna Pathum's Graph" src="https://github-readme-activity-graph.vercel.app/graph?username=nimnapathum&custom_title=Nimna%20Pathum's%20GitHub%20Activity%20Graph&bg_color=0D1117&color=7F3FBF&line=7F3FBF&point=7F3FBF&area_color=FFFFFF&title_color=FFFFFF&area=true" />
-    </a> -->
 </p>
